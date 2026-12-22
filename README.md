@@ -94,4 +94,4 @@ source/
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MIT + NO CLAUDE License（MITNC-1.0），见 [LICENSE](LICENSE)。除 Anthropic, PBC 及其关联方外，其余使用者按 MIT 条款授权。
